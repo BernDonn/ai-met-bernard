@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0c12">
+<title>AI met Bernard – aflevering 1: Skydive</title>
+<link rel="icon" type="image/jpeg" href="cover.jpg">
+<link rel="apple-touch-icon" href="cover.jpg">
+<meta name="description" content="Luister naar aflevering 1 van AI met Bernard over de Rotterdamse haven, Skydive van OpenAI en de vraag wat de mens doet en wat de AI doet. 5 minuten.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="AI met Bernard">
+<meta property="og:title" content="AI met Bernard – aflevering 1: Skydive">
+<meta property="og:description" content="Een korte podcast over de Rotterdamse haven, Skydive van OpenAI en de vraag wat de mens doet en wat de AI doet.">
+<meta property="og:url" content="https://berndonn.github.io/ai-met-bernard/">
+<meta property="og:image" content="https://berndonn.github.io/ai-met-bernard/cover.jpg">
+<meta property="og:image:secure_url" content="https://berndonn.github.io/ai-met-bernard/cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="AI met Bernard – aflevering 1: Skydive">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI met Bernard – aflevering 1: Skydive">
+<meta name="twitter:description" content="Een korte podcast over de Rotterdamse haven, Skydive van OpenAI en de vraag wat de mens doet en wat de AI doet.">
+<meta name="twitter:image" content="https://berndonn.github.io/ai-met-bernard/cover.jpg">
+<style>
+:root{color-scheme:dark;--ink:#f7f3e8;--muted:#b9b2a0;--gold:#f7c948;--blue:#4f74ff;--line:rgba(247,201,72,.22);--panel:#14121a}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font:1rem/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 0%,#2a2210 0%,#14110b 38%,#09080c 78%);padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(26px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));display:flex;flex-direction:column;align-items:center}
+main{width:100%;max-width:660px;margin-inline:auto;display:flex;flex-direction:column;align-items:center}
+.studio{isolation:isolate;width:min(100%,660px);border:1px solid var(--line);border-radius:clamp(18px,4.5vw,30px);overflow:hidden;background:#100e15;box-shadow:0 18px 60px rgba(0,0,0,.55)}
+.art{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#111}
+.console{padding:clamp(14px,3.5vw,24px);background:linear-gradient(160deg,#1a1724,#0f0d14 70%)}
+.kicker{margin:0 0 4px;color:var(--gold);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+h1{margin:0;font-size:clamp(1.55rem,5.4vw,2.35rem);line-height:1.12;letter-spacing:-.01em}
+.meta{margin:6px 0 0;color:var(--muted);font-size:.84rem}
+.wave{display:block;width:100%;height:46px;margin:16px 0 4px;border-radius:8px;background:linear-gradient(90deg,transparent,rgba(247,201,72,.07),transparent)}
+.timeline{display:grid;grid-template-columns:3.4rem minmax(0,1fr) 3.4rem;gap:10px;align-items:center;color:var(--muted);font-size:.8rem;font-variant-numeric:tabular-nums}
+.timeline span:last-child{text-align:right}
+input[type=range]{width:100%;min-width:0;margin:0;accent-color:var(--gold);cursor:pointer;height:26px}
+.cc-caption{margin:8px 0 0;padding:8px 10px;border-radius:8px;background:rgba(255,255,255,.06);font-size:.92rem;line-height:1.35;min-height:0}
+.cc-caption[hidden]{display:none}
+.keys{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+button{font:inherit;color:var(--ink);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:9px 15px;cursor:pointer;-webkit-tap-highlight-color:transparent;min-height:44px}
+button:hover{background:rgba(255,255,255,.13)}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button:disabled{opacity:.42;cursor:default}
+#play{width:56px;height:56px;padding:0;display:grid;place-items:center;background:var(--gold);color:#111;border:0;border-radius:50%;flex:0 0 auto}
+#play:hover{background:#ffd75e}
+#play svg{width:24px;height:24px;fill:currentColor}
+#play .pause-paths{display:none}
+#play.playing .play-paths{display:none}
+#play.playing .pause-paths{display:inline}
+.smallbtn{padding:8px 13px;font-size:.86rem}
+.smallbtn[aria-pressed=true]{background:rgba(247,201,72,.18);border-color:rgba(247,201,72,.55);color:var(--gold)}
+.keys .spacer{flex:1 1 auto}
+.notes{margin-top:10px;border-top:1px solid rgba(255,255,255,.1);padding-top:10px}
+.notes h2{margin:10px 0 6px;font-size:1rem}
+.notes ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.notes ol button{width:100%;display:flex;gap:10px;text-align:left;background:transparent;border:0;padding:7px 8px;border-radius:8px;font-size:.92rem;min-height:36px}
+.notes ol button:hover{background:rgba(255,255,255,.07)}
+.notes ol button.active{background:rgba(247,201,72,.14)}
+.notes ol button.active .t{color:#ffd75e}
+.notes ol .t{color:var(--gold);font-variant-numeric:tabular-nums;flex:0 0 3.2rem}
+.notes p{color:var(--muted);font-size:.84rem}
+.notes a{color:var(--blue)}
+footer{margin:16px 0 0;max-width:660px;color:var(--muted);font-size:.82rem;text-align:center}
+.status{margin:8px 0 0;color:#ffb4a8;font-size:.86rem}
+.status[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<article class="studio" aria-label="Luisterstudio AI met Bernard">
+<img class="art" src="cover-large.jpg" width="1200" height="1200" alt="Podcastcover AI met Bernard – aflevering 1: Skydive" fetchpriority="high">
+<div class="console">
+<p class="kicker">AI met Bernard · aflevering 1</p>
+<h1>Skydive</h1>
+<p class="meta">21 december 2026 · 5:22 · stem: AI-kloon van Bernard</p>
+<canvas id="wave" class="wave" aria-hidden="true"></canvas>
+<div class="timeline">
+<span id="elapsed">0:00</span>
+<input id="seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Positie in de uitzending" disabled>
+<span id="duration">–:–</span>
+</div>
+<p id="cc" class="cc-caption" hidden></p>
+<div class="keys">
+<button id="back" type="button" class="smallbtn" aria-label="15 seconden terug" disabled>−15 s</button>
+<button id="play" type="button" aria-label="Afspelen" disabled>
+<svg viewBox="0 0 24 24" aria-hidden="true"><g class="play-paths"><path d="M8 5a.7.7 0 0 1 1.1-.6l11 6.9a.8.8 0 0 1 0 1.4l-11 6.9A.7.7 0 0 1 8 19z"/></g><g class="pause-paths"><rect x="6" y="5" width="4.2" height="14" rx="1"/><rect x="13.8" y="5" width="4.2" height="14" rx="1"/></g></svg>
+</button>
+<button id="forward" type="button" class="smallbtn" aria-label="15 seconden vooruit" disabled>+15 s</button>
+<button id="speed" type="button" class="smallbtn" aria-label="Afspeelsnelheid 1 keer; schakel naar 1,25 keer">1×</button>
+<button id="cc-toggle" type="button" class="smallbtn" aria-pressed="false" aria-controls="cc">CC</button>
+<button id="notes-toggle" type="button" class="smallbtn" aria-expanded="false" aria-controls="notes">Shownotes</button>
+</div>
+<p id="status" class="status" role="status" hidden></p>
+<div id="notes" class="notes" hidden>
+<h2>Onderdelen</h2>
+<ol id="chapters"></ol>
+<h2>Bronnen</h2>
+<ul>
+<li><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">Skydive: officiële aankondiging van OpenAI (14 december 2026)</a></li>
+<li>OpenAI Help Center: Skydive holiday promo — wie Skydive tijdelijk mag proberen.</li>
+<li>The Keyword: Skydive op de Mac.</li>
+<li>Port of Rotterdam, Digital Report 2025, case study 2: Fairway traffic planning.</li>
+<li>BCG en TIC4.0 (2026): How ports and terminals can prove AI value.</li>
+<li><a href="https://planetshooter.info/podcast/index.php?aflevering=2026-12-17-db23be6a9123beb9f8d78238" target="_blank" rel="noopener noreferrer">AI met Peter: Skydive in het onderwijs, van leesles tot onderzoek (17 december 2026)</a></li>
+<li>Nuldocument Minor Digital Business &amp; Generative AI, versie 6.</li>
+</ul>
+<p>AI kan fouten maken. De bronnen staan ook op Blackboard.</p>
+</div>
+</div>
+</article>
+<footer>
+AI met Bernard · aflevering 1: Skydive. Tekst geschreven met hulp van AI; ingesproken met een AI-kloon van de stem van Bernard (ElevenLabs). Muziek intro/outro: tune uit AI met Peter (Peter Hollands).
+</footer>
+</main>
+<audio id="episode" preload="metadata" src="audio/aflevering-1-skydive.mp3"></audio>
+<script>
+(() => {
+  const WAVE = [0.73, 0.984, 1.0, 0.546, 0.677, 0.621, 0.625, 0.586, 0.584, 0.594, 0.458, 0.673, 0.563, 0.372, 0.642, 0.693, 0.651, 0.444, 0.33, 0.776, 0.38, 0.671, 0.343, 0.808, 0.354, 0.685, 0.359, 0.397, 0.634, 0.639, 0.408, 0.437, 0.491, 0.635, 0.512, 0.765, 0.505, 0.53, 0.615, 0.434, 0.522, 0.57, 0.434, 0.623, 0.615, 0.787, 0.626, 0.842, 0.611, 0.611, 0.758, 0.453, 0.738, 0.501, 0.744, 0.622, 0.439, 0.664, 0.559, 0.526, 0.638, 0.545, 0.607, 0.425, 0.809, 0.424, 0.623, 0.563, 0.618, 0.718, 0.403, 0.693, 0.782, 0.692, 0.694, 0.825, 0.749, 0.358, 0.859, 0.471, 0.665, 0.541, 0.494, 0.605, 0.623, 0.5, 0.57, 0.554, 0.539, 0.692, 0.393, 0.709, 0.671, 0.632, 0.696, 0.393, 0.505, 0.663, 0.538, 0.769, 0.429, 0.846, 0.596, 0.538, 0.562, 0.782, 0.57, 0.662, 0.461, 0.57, 0.719, 0.592, 0.664, 0.69, 0.366, 0.556, 0.602, 0.515, 0.762, 0.481, 0.42, 0.534, 0.687, 0.486, 0.672, 0.637, 0.483, 0.481, 0.652, 0.687, 0.386, 0.582, 0.723, 0.555, 0.539, 0.508, 0.523, 0.508, 0.373, 0.722, 0.662, 0.564, 0.643, 0.609, 0.678, 0.609, 0.573, 0.679, 0.871, 0.689, 0.648, 0.594, 0.573, 0.47, 0.586, 0.761, 0.326, 0.644, 0.618, 0.608];
+  const CHAPTERS = [[0, "Muziek (intro)"], [5, "Opening: welkom en mijn stem (AI-kloon)"], [26, "Voor wie: jullie"], [44, "De Rotterdamse haven"], [65, "AI voorspelt aankomst; havenmeester beslist"], [85, "Aantonen met nulmeting en KPI"], [95, "Felix en Eva"], [122, "Wat als je zo iemand naast je had?"], [128, "Skydive"], [142, "Claude en Gemini"], [157, "Nog niet voor iedereen"], [176, "De leerbegeleider"], [186, "Digital Report"], [196, "Value case"], [203, "Swimlanes"], [211, "Responsible AI"], [221, "Chatbot versus agent"], [231, "Mijn advies"], [243, "Wees kritisch"], [254, "AI-gebruik verantwoorden"], [266, "Je opdracht"], [282, "Perspectief"], [295, "Sluiting"], [301, "AI-disclosure en bronnen"]];
+  const a = document.getElementById('episode');
+  const $ = id => document.getElementById(id);
+  const playBtn = $('play'), back = $('back'), fwd = $('forward'), speedBtn = $('speed'),
+        ccBtn = $('cc-toggle'), ccBox = $('cc'), notesBtn = $('notes-toggle'), notes = $('notes'),
+        chaptersOl = $('chapters'), seek = $('seek'), elapsed = $('elapsed'), duration = $('duration'),
+        wave = $('wave'), status = $('status');
+
+  const fmt = s => { s = Math.max(0, Math.floor(s || 0)); const m = Math.floor(s / 60), sec = String(s % 60).padStart(2, '0'); return m + ':' + sec; };
+  function say(t) { status.textContent = t; status.hidden = !t; }
+
+  // Hoofdstukken
+  const chapBtns = [];
+  CHAPTERS.forEach(([t, label], i) => {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.type = 'button';
+    const time = document.createElement('span'); time.className = 't'; time.textContent = fmt(t);
+    const txt = document.createElement('span'); txt.textContent = label;
+    b.append(time, txt);
+    b.addEventListener('click', async () => { a.currentTime = t; try { await a.play(); } catch { say('Afspelen lukt niet. Probeer opnieuw.'); } });
+    chapBtns.push(b);
+    li.append(b); chaptersOl.append(li);
+  });
+
+  // Golfvorm (vooraf berekende RMS-enveloppe van de echte audio)
+  function drawWave() {
+    const dpr = window.devicePixelRatio || 1, w = wave.clientWidth, h = wave.clientHeight;
+    if (wave.width !== Math.round(w * dpr) || wave.height !== Math.round(h * dpr)) { wave.width = Math.round(w * dpr); wave.height = Math.round(h * dpr); }
+    const c = wave.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, w, h);
+    const n = WAVE.length, step = w / n, prog = a.duration ? a.currentTime / a.duration : 0;
+    for (let i = 0; i < n; i++) {
+      const v = Math.max(0.06, WAVE[i]), bh = v * (h - 6), x = i * step + step * 0.16, bw = Math.max(1.5, step * 0.68);
+      c.fillStyle = (i + 0.5) / n <= prog ? '#f7c948' : 'rgba(247,243,232,.32)';
+      c.beginPath(); c.roundRect(x, (h - bh) / 2, bw, bh, Math.min(2, bw / 2)); c.fill();
+    }
+  }
+
+  function update() {
+    const d = a.duration, valid = Number.isFinite(d) && d > 0;
+    seek.disabled = back.disabled = fwd.disabled = playBtn.disabled = !valid;
+    if (valid) seek.max = String(d);
+    if (!seeking) seek.value = String(a.currentTime || 0);
+    elapsed.textContent = fmt(a.currentTime); duration.textContent = valid ? fmt(d) : '–:–';
+    seek.setAttribute('aria-valuetext', fmt(seek.value) + ' van ' + duration.textContent);
+    playBtn.classList.toggle('playing', !a.paused && !a.ended);
+    playBtn.setAttribute('aria-label', a.paused || a.ended ? 'Afspelen' : 'Pauzeren');
+    let ci = 0; for (let i = 0; i < CHAPTERS.length; i++) { if ((a.currentTime || 0) >= CHAPTERS[i][0]) ci = i; }
+    chapBtns.forEach((b, i) => b.classList.toggle('active', i === ci));
+    drawWave();
+  }
+
+  // Ondertitels uit SRT
+  let cues = [];
+  function ts(x) { const [h, m, rest] = x.split(':'); const [s, ms] = rest.replace('.', ',').split(','); return (+h) * 3600 + (+m) * 60 + (+s) + (+ms) / 1000; }
+  fetch('captions.srt').then(r => r.ok ? r.text() : Promise.reject()).then(txt => {
+    cues = txt.replace(/\r/g, '').split('\n\n').map(b => b.split('\n')).filter(l => l.length >= 3 && l[1].includes('-->'))
+      .map(l => ({ start: ts(l[1].split(' --> ')[0].trim()), end: ts(l[1].split(' --> ')[1].trim()), text: l.slice(2).join(' ').trim() }))
+      .filter(c => c.text && c.text !== '[muziek]');
+  }).catch(() => {});
+
+  function updateCC() {
+    if (ccBox.hidden) return;
+    const t = a.currentTime, cue = cues.find(c => t >= c.start && t < c.end);
+    ccBox.textContent = cue ? cue.text : '';
+    if (!cue) ccBox.textContent = '';
+  }
+
+  playBtn.addEventListener('click', async () => {
+    if (!a.paused && !a.ended) { a.pause(); return; }
+    say('');
+    try { await a.play(); } catch { say('Afspelen lukt niet. Controleer je verbinding en probeer opnieuw.'); }
+  });
+  back.addEventListener('click', () => { a.currentTime = Math.max(0, (a.currentTime || 0) - 15); });
+  fwd.addEventListener('click', () => { if (Number.isFinite(a.duration)) a.currentTime = Math.min(a.duration, (a.currentTime || 0) + 15); });
+
+  const speeds = [1, 1.25, 1.5]; let si = 0;
+  speedBtn.addEventListener('click', () => {
+    si = (si + 1) % speeds.length; a.playbackRate = speeds[si];
+    speedBtn.textContent = speeds[si] === 1 ? '1×' : String(speeds[si]).replace('.', ',') + '×';
+    speedBtn.setAttribute('aria-label', 'Afspeelsnelheid ' + speeds[si] + ' keer');
+  });
+  ccBtn.addEventListener('click', () => {
+    const on = ccBox.hidden; ccBox.hidden = !on; ccBtn.setAttribute('aria-pressed', String(on));
+    updateCC();
+  });
+  notesBtn.addEventListener('click', () => {
+    const open = notes.hidden; notes.hidden = !open; notesBtn.setAttribute('aria-expanded', String(open));
+  });
+
+  let seeking = false;
+  seek.addEventListener('pointerdown', () => { seeking = true; });
+  seek.addEventListener('input', () => { if (Number.isFinite(a.duration)) a.currentTime = +seek.value; });
+  window.addEventListener('pointerup', () => { seeking = false; });
+  window.addEventListener('pointercancel', () => { seeking = false; });
+
+  a.addEventListener('loadedmetadata', update);
+  a.addEventListener('durationchange', update);
+  a.addEventListener('timeupdate', () => { update(); updateCC(); });
+  a.addEventListener('play', update);
+  a.addEventListener('pause', update);
+  a.addEventListener('ended', () => { update(); updateCC(); });
+  a.addEventListener('error', () => say('De audio kan niet worden geladen.'));
+  window.addEventListener('resize', drawWave);
+
+  document.addEventListener('keydown', e => {
+    if (e.target && e.target.closest && e.target.closest('input, button, textarea, select')) return;
+    if (e.code === 'Space') { e.preventDefault(); playBtn.click(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); fwd.click(); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); back.click(); }
+  });
+
+  update(); drawWave();
+})();
+</script>
+</body>
+</html>
