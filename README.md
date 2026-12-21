@@ -1,6 +1,6 @@
 # AI met Bernard — luisterstudio
 
-Luisterpagina voor de podcast **AI met Bernard** (aflevering 1: Skydive, 5:22).
+Luisterpagina voor de podcast **AI met Bernard** (aflevering 1: Skydive, 5:19).
 
 - `index.html` — de luisterstudio met speler, golfvorm, ondertitels (SRT) en shownotes
 - `cover.jpg` / `cover-large.jpg` — cover (600×600 voor de linkpreview, 1200×1200 op de pagina)
