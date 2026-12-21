@@ -8,6 +8,5 @@ Luisterpagina voor de podcast **AI met Bernard** (aflevering 1: Skydive, 5:17).
 - `captions.srt` — ondertitels
 
 Stem: AI-kloon van Bernard (ElevenLabs). Tekst geschreven met hulp van AI.
-Muziek intro/outro: tune uit AI met Peter (Peter Hollands).
 
 Pagina gegenereerd op 21 december 2026.
