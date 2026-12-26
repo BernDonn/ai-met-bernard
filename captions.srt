@@ -1,95 +1,91 @@
 1
-00:00:00,000 --> 00:00:04,200
+00:00:00,000 --> 00:00:03,600
 [muziek]
 
 2
-00:00:03,600 --> 00:00:25,561
-Welkom bij AI met Bernard! Aflevering één. Hoi, leuk dat je luistert. Je hoort nu mijn stem. En toch ook weer niet. Deze tekst heb ik zelf geschreven, maar een AI-kloon van mijn stem spreekt hem in. Onthoud dat goed! Want in deze minor draait alles om één vraag: wat doet de mens, en wat doet de AI?
+00:00:03,200 --> 00:00:26,473
+Welkom bij AI met Bernard. Ik hoop dat jullie een fijne jaarwisseling hebben gehad en leuk dat je luistert naar deze aflevering. Je hoort nu mijn stem. En toch ook weer niet. Deze tekst heb ik zelf geschreven, maar een AI-kloon van mijn stem spreekt hem in. Onthoud dat goed! Want in deze minor draait alles om één vraag: wat doet de mens, en wat doet de AI?
 
 3
-00:00:25,561 --> 00:00:43,482
+00:00:26,473 --> 00:00:42,335
 Deze podcast is alleen voor jullie. De studenten van de minor Digital Business en Generative AI bij TIO, in Amsterdam en in Groningen. Vanaf januari geef ik twee van de vier vakken in deze AI-minor: Digital Innovation en Human-AI Collaboration.
 
 4
-00:00:43,482 --> 00:01:03,680
+00:00:42,335 --> 00:01:00,212
 De rode draad door de hele minor is de Rotterdamse haven. Een schip meldt dat het niet om tien uur aankomt, maar om twaalf uur. Dan schuift alles mee: de ligplaats, de loodsen, de sleepboten en de ploeg op de terminal. Wie ziet het als eerste? Wie beslist? En wat doet de AI?
 
 5
-00:01:04,280 --> 00:01:23,400
-Het Havenbedrijf heeft al een proef gedaan met een AI-model dat aankomsttijden voorspelt. Zo'n model kijkt bijvoorbeeld naar AIS-data, eerdere scheepsbezoeken, de diepgang en het weer, en geeft de havenmeester een advies. De havenmeester beslist. Die zin is eigenlijk de hele minor in het klein.
+00:01:00,812 --> 00:01:15,132
+We gaan er een mooie interactieve case van maken: een webapp die je zelf mag bouwen om vaarroutes, brandstofverbruik en CO2-uitstoot te simuleren, met zelfs een 3D-simulatie van de aankomst. En dat doen we met behulp van generatieve AI.
 
 6
-00:01:24,000 --> 00:01:33,200
-En of het echt werkt, moet je aantonen. Minder wachttijd, minder brandstof, minder uitstoot. Met een nulmeting en een heldere KPI.
+00:01:15,732 --> 00:01:43,092
+Studenten die van mij al les hebben gehad, kennen mijn assistenten Eva en Felix denk ik nog wel. Felix belt een restaurant en reserveert een tafel. Eva zoekt bronnen op, schrijft een tekst en maakt er audio van. Ze heeft ook meegeholpen aan deze aflevering. Het zijn geen chatbots waar je één vraag in typt. Het zijn agents, in dit geval gebaseerd op het open-source platform Hermes. Ze werken met bronnen en tools, onthouden wat er eerder gebeurde, en ik houd zelf de regie.
 
 7
-00:01:33,800 --> 00:02:00,120
-Nu even Felix en Eva. Die ken je waarschijnlijk uit mijn demonstraties met Hermes Agent. Felix belt een restaurant en reserveert een tafel. Eva zoekt bronnen op, schrijft een tekst en maakt er audio van. Ze heeft ook meegeholpen aan deze aflevering. Het zijn geen chatbots waar je één vraag in typt. Het zijn agents die werken met bronnen en tools, die onthouden wat er eerder gebeurde, en waarbij ik de regie houd.
-
-8
-00:02:00,720 --> 00:02:06,720
+00:01:43,692 --> 00:01:49,372
 En nu een vraag aan jou. Wat als je zo iemand naast je had, terwijl je op je laptop werkt?
 
-9
-00:02:07,320 --> 00:02:20,920
-Op veertien december kwam OpenAI met Skydive. Het zit in de ChatGPT-app voor de Mac. Je zegt wat je wilt, en Skydive doet het op je eigen scherm. Maar het kan ook alleen aanwijzen, zodat je het zelf doet.
+8
+00:01:49,972 --> 00:02:03,012
+Op veertien december kwam OpenAI met Skydive. Het zit in de ChatGPT-app voor Mac en Windows. Je zegt wat je wilt, en Skydive doet het op je eigen scherm. Maar het kan ook alleen aanwijzen, zodat je het zelf doet.
 
-10
-00:02:21,520 --> 00:02:35,280
+9
+00:02:03,612 --> 00:02:16,732
 Jouw eigen Eva of Felix dus, maar dan binnen ChatGPT. En Skydive is niet de enige. Ook Claude van Anthropic en Gemini van Google kunnen inmiddels met je meekijken of taken voor je uitvoeren.
 
+10
+00:02:17,332 --> 00:02:34,532
+In Nederland heb je Skydive nu nog niet met een gewoon Plus-abonnement. Alleen met een zakelijk account met Business Premium, op Mac of Windows. Ik denk dat dat snel verandert, misschien al als je deze aflevering beluistert. Ook dat is een les in Digital Innovation: een innovatie komt niet overal tegelijk.
+
 11
-00:02:35,880 --> 00:02:54,600
-In Nederland heb je Skydive nu nog niet met een gewoon Plus-abonnement. Alleen met een zakelijk account met Business Premium, en op een Mac. Ik denk dat dat snel verandert, misschien al als je deze aflevering beluistert. Ook dat is een les in Digital Innovation: een innovatie komt niet overal tegelijk.
+00:02:35,132 --> 00:02:44,172
+Dan mijn filosofische vraag. Wat als elke student een leerbegeleider naast zich heeft die meekijkt? Voor mijn twee vakken ziet dat er zo uit.
 
 12
-00:02:55,200 --> 00:03:04,480
-Dan mijn filosofische vraag. Wat als elke student een leerbegeleider naast zich heeft die meekijkt? Voor onze minor ziet dat er zo uit.
+00:02:44,772 --> 00:02:54,372
+Je leest het Digital Report van de haven. De begeleider wijst de passages over AI op je scherm aan en vraagt: is dit al in gebruik, of is het nog een plan?
 
 13
-00:03:05,080 --> 00:03:14,760
-Je leest het Digital Report van de haven. De begeleider markeert de passages over AI en vraagt: is dit al in gebruik, of is het nog een plan?
+00:02:54,972 --> 00:03:05,532
+Je bouwt aan je eigen haven-webapp met generatieve AI. De begeleider kijkt mee in je simulatie en vraagt: klopt dit brandstofverbruik wel, of heeft de AI maar een getal verzonnen?
 
 14
-00:03:15,360 --> 00:03:21,120
-Je rekent aan je value case. Hij omcirkelt de aanname waar je hele berekening op leunt.
-
-15
-00:03:21,720 --> 00:03:29,480
+00:03:06,132 --> 00:03:13,252
 Je tekent de swimlanes voor dat schip van twaalf uur. Hij wijst de plek aan waar een overdracht ontbreekt. Wie belt de loodsen?
 
-16
-00:03:30,080 --> 00:03:39,840
-En dan de vraag voor Responsible AI. Een agent die je hele scherm ziet, ziet ook alles wat daarop staat. Welke spelregels horen daarbij?
+15
+00:03:13,852 --> 00:03:22,972
+En dan de vraag die er altijd bij hoort. Een agent die je hele scherm ziet, ziet ook alles wat daarop staat. Welke spelregels spreken we daarbij af?
 
-17
-00:03:40,440 --> 00:03:49,800
+16
+00:03:23,572 --> 00:03:32,052
 Een gewone chatbot kan je vertellen wat je moet doen. Een agent als Skydive kan die uitleg verbinden aan wat je op dat moment op je scherm ziet en doet.
 
-18
-00:03:50,400 --> 00:04:01,440
+17
+00:03:32,652 --> 00:03:42,972
 Mijn advies: geef hem één instructie mee. Neem het werk niet van mij over. Kijk mee, geef me een aanwijzing als ik vastloop, en laat mij zelf de oplossing vinden.
 
-19
-00:04:02,040 --> 00:04:12,520
+18
+00:03:43,572 --> 00:03:53,332
 Maar wees kritisch. Of dit echt tot betere leerresultaten leidt, moet de praktijk nog uitwijzen. Dit zijn mogelijke toepassingen, geen bewezen verbeteringen.
 
-20
-00:04:13,120 --> 00:04:24,960
+19
+00:03:53,932 --> 00:04:04,812
 AI mag in deze minor. Maar je verantwoordt welke tool je gebruikte, waarvoor, en hoe je de uitkomst controleerde. Want aan het eind sta jij voor de groep. Niet je agent.
 
-21
-00:04:25,560 --> 00:04:40,520
+20
+00:04:05,412 --> 00:04:18,612
 Probeer dit alvast. Schrijf drie taken op die moeten gebeuren als dat schip twee uur later komt. Zet achter elke taak één woord: mens, regel of AI-advies. En neem dat lijstje mee naar de eerste les.
 
-22
-00:04:41,120 --> 00:04:53,360
+21
+00:04:19,212 --> 00:04:31,052
 Een persoonlijke begeleider, op het moment dat je hem nodig hebt. Niet als vervanger van de docent, maar als verlenging van wat een docent kan doen. En wie verder wil, kan later zijn eigen Eva of Felix bouwen.
 
-23
-00:04:53,960 --> 00:04:59,240
+22
+00:04:31,652 --> 00:04:36,692
 Dat was AI met Bernard. Tot in januari, in Amsterdam of in Groningen.
 
-24
-00:04:59,840 --> 00:05:13,360
-Deze aflevering heb ik geschreven met hulp van AI en ingesproken met een AI-kloon van mijn stem, gemaakt met ElevenLabs. AI kan fouten maken. De bronnen staan op Blackboard en in de shownotes.
+23
+00:04:37,292 --> 00:04:48,892
+Deze aflevering heb ik geschreven met hulp van AI en ingesproken met een AI-kloon van mijn stem, gemaakt met ElevenLabs. De bronnen staan op Blackboard en in de shownotes van deze podcast.
